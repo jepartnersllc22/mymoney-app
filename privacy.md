@@ -133,4 +133,4 @@ For questions, support or privacy-related inquiries, please contact:
 
 Email: jepartnersllc22@gmail.com
 
-Official website: MyMoney
+Official website: https://jepartnersllc22.github.io/mymoney-app/
