@@ -1,136 +1,36 @@
-MyMoney Privacy Policy
+---
+title: WalletOrg Privacy Policy
+permalink: /privacy.html
+---
 
-Effective date: December 29, 2026
-Last updated: December 30, 2026
+# WalletOrg Privacy Policy
 
-1. Introduction
+Effective: December 29, 2026. Last updated: December 30, 2026.
 
-MyMoney is a personal financial management application designed to help users track income, expenses, recurring bills, receipts, savings goals and financial activity.
+WalletOrg is provided by J&E Software. This policy describes the app's intended data handling.
 
-We respect your privacy and are committed to protecting your personal information.
+## Financial records and local storage
+WalletOrg stores records on your device, including income, expenses, payment methods, notes, bills, savings goals, receipt details (including merchant, category, date, amount and tax), receipt images and preferences. No WalletOrg account or dedicated cloud synchronization is required. The app does not connect to bank accounts or initiate bill payments; payment confirmations record payments you have already made.
 
-2. Financial Information
+## Voice entry and receipt recognition
+Microphone access is used when you choose voice entry. Your device's speech recognition service may process audio remotely and may require internet access, subject to that provider's privacy terms. Receipt recognition processes receipt information to assist with entry. Review recognized information before saving.
 
-MyMoney stores financial records locally on your device, including:
+## Permissions and reminders
+The app may request microphone, notification and image access as needed for its features. Internet access may be used by device services. Bill reminders may be restored after device restart or time changes. You can manage permissions in device settings.
 
-Income records
+## Exports and backups
+You can export financial reports, local records and receipt records or images using PDF, Excel, JSON or ZIP files as applicable. Local record backups do not include receipt image files; export those separately. Files shared or saved outside the app are subject to the destination's privacy and security practices. Device or operating system backup settings may also affect storage.
 
-Expense records
+## Advertising, sales and purchases
+WalletOrg does not include advertising or sell personal information. It is offered as a one-time paid download without a subscription. Google Play processes purchases under its own terms and privacy policy. WalletOrg does not receive your full payment card details.
 
-Bill information
+## Retention and deletion
+You can delete records using available app controls or clear app data through Android settings. Uninstalling the app generally removes its local data. Copies exported or backed up elsewhere must be deleted separately. Use device security controls to protect sensitive information.
 
-Payment history
+## Children
+WalletOrg is intended for a general audience and is not directed to children under 13.
 
-Receipt images and associated information
+## Changes and contact
+Updates to this policy will be posted here. For privacy questions or support, contact [jepartnersllc22@gmail.com](mailto:jepartnersllc22@gmail.com).
 
-Merchant names and expense categories
-
-Savings goals
-
-Financial preferences and settings
-
-MyMoney does not require a user account or a connection to your bank account.
-
-MyMoney is a financial recordkeeping application. It does not process bill payments, transfer funds or initiate banking transactions.
-
-3. Microphone and Voice Recognition
-
-MyMoney requests microphone permission to enable optional voice-based income and expense entry.
-
-Voice recognition uses your device's speech recognition services. Depending on your device, settings and speech recognition provider, audio may be processed locally or transmitted to the provider's servers.
-
-You may disable microphone access through your device settings and continue using manual entry.
-
-4. Receipts and Images
-
-MyMoney allows users to add, organize, view and export receipt images associated with their financial records.
-
-Receipt images and associated information are stored locally within the application's storage.
-
-MyMoney may request access to your camera, photos or files when required to support receipt-related functionality.
-
-Receipt images may contain sensitive personal or financial information. Users are responsible for managing and protecting the images they choose to store or export.
-
-5. Internet Access
-
-MyMoney includes internet access permission to support functionality that may require network connectivity, including device-provided speech recognition services.
-
-MyMoney does not require a cloud account to manage financial records.
-
-6. Notifications
-
-MyMoney requests notification permission to provide bill payment reminders.
-
-The application also uses device restart events to restore scheduled reminders.
-
-Confirming a bill payment within MyMoney updates your financial records only. It does not send money or initiate an actual payment.
-
-7. Reports, Exports and Backups
-
-MyMoney allows users to generate and export financial reports, receipt archives and application backups.
-
-Supported export functionality may include:
-
-PDF financial reports
-
-Excel spreadsheets
-
-ZIP receipt archives
-
-Local financial data backups
-
-Exported files may contain sensitive financial information.
-
-When users choose to save, share or transfer exported files using external applications or cloud storage providers, those files become subject to the privacy and security practices of the selected services.
-
-Users are responsible for securely storing and managing their exported files and backups.
-
-8. Data Sharing and Advertising
-
-MyMoney does not sell personal financial information or display advertisements.
-
-Third-party services, including device-provided speech recognition, operating system services and Google Play, may process information according to their respective privacy policies.
-
-Information voluntarily shared through export or sharing features is managed by the services selected by the user.
-
-9. Purchases
-
-MyMoney is offered as a paid application without a recurring subscription.
-
-Purchases through Google Play are processed by Google. Payment information is handled by Google and is not directly collected by MyMoney.
-
-10. Data Storage and Deletion
-
-Financial information and receipt records are stored locally on your device.
-
-MyMoney does not provide a dedicated cloud synchronization service.
-
-Users may delete locally stored application data through their device settings or by uninstalling the application.
-
-Device backups, exported reports, receipt archives and manually created backup files may remain separately and must be managed or deleted through the appropriate device or storage provider.
-
-11. Data Security
-
-Users are encouraged to protect their devices using passwords, PINs or biometric security.
-
-Users should securely manage exported financial records, receipt images and backup files to prevent unauthorized access.
-
-No method of electronic storage is completely secure.
-
-12. Children's Privacy
-
-MyMoney is intended for general personal financial management and is not specifically directed toward children under the age of 13.
-
-13. Changes to This Policy
-
-This privacy policy may be updated to reflect changes in application functionality, legal requirements or privacy practices.
-
-The latest version will be available on the official MyMoney website.
-
-14. Contact Us
-
-For questions, support or privacy-related inquiries, please contact:
-
-Email: jepartnersllc22@gmail.com
-
-Official website: https://jepartnersllc22.github.io/mymoney-app/
+Website: [WalletOrg](https://jepartnersllc22.github.io/mymoney-app/).
